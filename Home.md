@@ -1,5 +1,5 @@
 document to view wiki
-
+标准模板
 
 ```
 
